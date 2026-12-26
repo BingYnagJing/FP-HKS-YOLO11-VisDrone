@@ -1,0 +1,87 @@
+{
+  "baseline": {
+    "plan": null,
+    "topology_f_indices_identical": true,
+    "state_dict_keys_exact_equal": "499/499",
+    "native_pretrained_items_matched": 448,
+    "init_forward_max_abs_diff": 0.0,
+    "branch_grad_nonzero": true,
+    "params_M": 2.592,
+    "GFLOPs": 6.448,
+    "wrapped_C3k2_count": 0
+  },
+  "scale_s": {
+    "plan": null,
+    "topology_f_indices_identical": true,
+    "state_dict_keys_exact_equal": "499/499",
+    "native_pretrained_items_matched": 493,
+    "init_forward_max_abs_diff": 0.0,
+    "branch_grad_nonzero": true,
+    "params_M": 9.432,
+    "GFLOPs": 21.563,
+    "wrapped_C3k2_count": 0
+  },
+  "hks_bb4": {
+    "plan": {
+      "2": 3,
+      "4": 5,
+      "6": 7,
+      "8": 9
+    },
+    "topology_f_indices_identical": true,
+    "state_dict_keys_exact_equal": "499/499",
+    "native_pretrained_items_matched": 448,
+    "init_forward_max_abs_diff": 0.0,
+    "branch_grad_nonzero": true,
+    "params_M": 2.776,
+    "GFLOPs": 7.392,
+    "wrapped_C3k2_count": 4
+  },
+  "hks_bb3": {
+    "plan": {
+      "4": 5,
+      "6": 7,
+      "8": 9
+    },
+    "topology_f_indices_identical": true,
+    "state_dict_keys_exact_equal": "499/499",
+    "native_pretrained_items_matched": 448,
+    "init_forward_max_abs_diff": 0.0,
+    "branch_grad_nonzero": true,
+    "params_M": 2.769,
+    "GFLOPs": 7.014,
+    "wrapped_C3k2_count": 3
+  },
+  "hks_neck": {
+    "plan": {
+      "13": 7,
+      "16": 5,
+      "19": 7,
+      "22": 9
+    },
+    "topology_f_indices_identical": true,
+    "state_dict_keys_exact_equal": "499/499",
+    "native_pretrained_items_matched": 448,
+    "init_forward_max_abs_diff": 0.0,
+    "branch_grad_nonzero": true,
+    "params_M": 2.778,
+    "GFLOPs": 6.84,
+    "wrapped_C3k2_count": 4
+  },
+  "s_hks_bb4": {
+    "plan": {
+      "2": 3,
+      "4": 5,
+      "6": 7,
+      "8": 9
+    },
+    "topology_f_indices_identical": true,
+    "state_dict_keys_exact_equal": "499/499",
+    "native_pretrained_items_matched": 493,
+    "init_forward_max_abs_diff": 0.0,
+    "branch_grad_nonzero": true,
+    "params_M": 10.133,
+    "GFLOPs": 25.156,
+    "wrapped_C3k2_count": 4
+  }
+}

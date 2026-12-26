@@ -1,0 +1,5 @@
+# 以下各行逐字摘自原始诊断日志 init_diag.log（仅提取含 matched 与 INIT_VAL 的关键输出行）：
+baseline-init matched 448 of 499
+INIT_VAL baseline {'metrics/precision(B)': 0.0049, 'metrics/recall(B)': 0.025, 'metrics/mAP50(B)': 0.0033, 'metrics/mAP50-95(B)': 0.0021, 'fitness': 0.0021}
+INIT_VAL p2_naive {'metrics/precision(B)': 0.0, 'metrics/recall(B)': 0.0, 'metrics/mAP50(B)': 0.0, 'metrics/mAP50-95(B)': 0.0, 'fitness': 0.0}
+INIT_VAL p2_smart {'metrics/precision(B)': 0.0015, 'metrics/recall(B)': 0.0109, 'metrics/mAP50(B)': 0.0008, 'metrics/mAP50-95(B)': 0.0003, 'fitness': 0.0003}

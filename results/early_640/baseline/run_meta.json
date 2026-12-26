@@ -1,0 +1,20 @@
+{
+  "experiment": "baseline",
+  "run_name": "baseline",
+  "ultralytics_version": "8.3.225",
+  "torch_version": "2.3.1+cu121",
+  "cuda_version": "12.1",
+  "gpu": "NVIDIA A10",
+  "params_unfused": 2624080,
+  "transfer_stats": null,
+  "data": "/mnt/workspace/VisDrone_YOLO11/datasets/VisDrone/visdrone.yaml",
+  "epochs": 40,
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "warmup_bias_lr": 0.001,
+  "seed": 42,
+  "fraction": 1.0,
+  "wall_seconds": 2055.11
+}

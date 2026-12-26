@@ -1,0 +1,26 @@
+{
+  "experiment": "p234_smart",
+  "run_name": "p234_smart",
+  "ultralytics_version": "8.3.225",
+  "torch_version": "2.13.0+cu130",
+  "cuda_version": "13.0",
+  "gpu": "NVIDIA A10",
+  "params_unfused": 1939838,
+  "transfer_stats": {
+    "transferred_tensors": 365,
+    "total_tensors": 493,
+    "transferred_params": 1839073,
+    "total_params": 1952478,
+    "param_ratio": 0.9419173993253701
+  },
+  "data": "/mnt/workspace/VisDrone_YOLO11/datasets/VisDrone/visdrone.yaml",
+  "epochs": 40,
+  "imgsz": 640,
+  "batch": 32,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "warmup_bias_lr": 0.001,
+  "seed": 42,
+  "fraction": 1.0,
+  "wall_seconds": 5738.08
+}

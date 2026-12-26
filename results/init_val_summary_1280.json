@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "desc": "YOLO11n 原生基线（P3/P4/P5 三尺度，原生 model.load 448/499）",
+    "reference_baseline": "baseline",
+    "init_max_abs_diff_vs_ref": 0.0,
+    "init_val_P": 0.007071,
+    "init_val_R": 0.023898,
+    "init_val_mAP50": 0.006062,
+    "init_val_mAP50-95": 0.00439
+  },
+  "hks_bb4": {
+    "desc": "FP-HKS [3,5,7,9]：四个骨干 C3k2 阶段原位包裹 HKS 残差多尺度分支（零初始化 1x1 投影）",
+    "reference_baseline": "baseline",
+    "init_max_abs_diff_vs_ref": 0.0,
+    "init_val_P": 0.007071,
+    "init_val_R": 0.023898,
+    "init_val_mAP50": 0.006062,
+    "init_val_mAP50-95": 0.00439
+  },
+  "scale_s": {
+    "desc": "YOLO11n→YOLO11s：宽度×2.0/深度×1.5 的结构容量扩展对照（官方 yolo11s.pt 原生迁移）",
+    "reference_baseline": "scale_s",
+    "init_max_abs_diff_vs_ref": 0.0,
+    "init_val_P": 0.067343,
+    "init_val_R": 0.092044,
+    "init_val_mAP50": 0.056484,
+    "init_val_mAP50-95": 0.039319
+  }
+}

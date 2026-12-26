@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "d_val_mAP50_pt": 0.0,
+    "d_val_mAP50_95_pt": 0.0,
+    "d_test_mAP50_pt": 0.0,
+    "d_test_mAP50_95_pt": 0.0,
+    "both_val_and_test_mAP5095_positive": false,
+    "batch": 8,
+    "train_min": 103.02,
+    "time_budget_stopped": "否"
+  },
+  "hks_bb4": {
+    "d_val_mAP50_pt": 0.73,
+    "d_val_mAP50_95_pt": 0.47,
+    "d_test_mAP50_pt": 1.199,
+    "d_test_mAP50_95_pt": 0.819,
+    "both_val_and_test_mAP5095_positive": true,
+    "batch": 8,
+    "train_min": 123.92,
+    "time_budget_stopped": "否"
+  },
+  "scale_s": {
+    "d_val_mAP50_pt": 8.27,
+    "d_val_mAP50_95_pt": 5.534,
+    "d_test_mAP50_pt": 6.333,
+    "d_test_mAP50_95_pt": 4.267,
+    "both_val_and_test_mAP5095_positive": true,
+    "batch": 8,
+    "train_min": 152.15,
+    "time_budget_stopped": "否"
+  }
+}

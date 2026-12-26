@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "tiny_<16": {
+      "hit": 6624,
+      "total": 30430,
+      "recall_pct": 21.77
+    },
+    "small_16-32": {
+      "hit": 15126,
+      "total": 24088,
+      "recall_pct": 62.79
+    },
+    "medium_32-96": {
+      "hit": 14717,
+      "total": 18908,
+      "recall_pct": 77.83
+    },
+    "large_>=96": {
+      "hit": 1382,
+      "total": 1675,
+      "recall_pct": 82.51
+    }
+  },
+  "p2_naive": {
+    "tiny_<16": {
+      "hit": 7798,
+      "total": 30430,
+      "recall_pct": 25.63
+    },
+    "small_16-32": {
+      "hit": 14841,
+      "total": 24088,
+      "recall_pct": 61.61
+    },
+    "medium_32-96": {
+      "hit": 14418,
+      "total": 18908,
+      "recall_pct": 76.25
+    },
+    "large_>=96": {
+      "hit": 1368,
+      "total": 1675,
+      "recall_pct": 81.67
+    }
+  }
+}

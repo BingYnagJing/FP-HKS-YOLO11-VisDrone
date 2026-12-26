@@ -1,0 +1,306 @@
+{
+  "rows": [
+    {
+      "run": "baseline",
+      "precision": 0.38309,
+      "recall": 0.2809,
+      "mAP50": 0.26071,
+      "mAP50-95": 0.14646,
+      "params_M": 2.592,
+      "GFLOPs": 6.448,
+      "lat_p50_ms": 7.586,
+      "lat_p95_ms": 10.832,
+      "fps_p50": 131.8,
+      "matched_pretrained_tensors": -1,
+      "batch": 16,
+      "train_min": 34.25,
+      "time_budget_stopped": "否",
+      "epochs_completed": 40,
+      "ms_branch_weight_abs_mean": "-"
+    },
+    {
+      "run": "scale_s",
+      "precision": 0.44939,
+      "recall": 0.33922,
+      "mAP50": 0.32612,
+      "mAP50-95": 0.19083,
+      "params_M": 9.432,
+      "GFLOPs": 21.563,
+      "lat_p50_ms": 7.768,
+      "lat_p95_ms": 7.996,
+      "fps_p50": 128.7,
+      "matched_pretrained_tensors": 493,
+      "batch": 16,
+      "train_min": 39.53,
+      "time_budget_stopped": "否",
+      "epochs_completed": 41,
+      "ms_branch_weight_abs_mean": "-"
+    },
+    {
+      "run": "hks_bb4",
+      "precision": 0.38309,
+      "recall": 0.2943,
+      "mAP50": 0.27111,
+      "mAP50-95": 0.15209,
+      "params_M": 2.776,
+      "GFLOPs": 7.392,
+      "lat_p50_ms": 9.528,
+      "lat_p95_ms": 10.93,
+      "fps_p50": 105.0,
+      "matched_pretrained_tensors": 448,
+      "batch": 16,
+      "train_min": 35.69,
+      "time_budget_stopped": "否",
+      "epochs_completed": 41,
+      "ms_branch_weight_abs_mean": 0.021264
+    },
+    {
+      "run": "s_hks_bb4",
+      "precision": 0.43857,
+      "recall": 0.35527,
+      "mAP50": 0.33173,
+      "mAP50-95": 0.19229,
+      "params_M": 10.133,
+      "GFLOPs": 25.156,
+      "lat_p50_ms": 9.561,
+      "lat_p95_ms": 10.207,
+      "fps_p50": 104.6,
+      "matched_pretrained_tensors": 493,
+      "batch": 16,
+      "train_min": 47.85,
+      "time_budget_stopped": "否",
+      "epochs_completed": 41,
+      "ms_branch_weight_abs_mean": 0.017058
+    },
+    {
+      "run": "hks_bb3",
+      "precision": 0.37011,
+      "recall": 0.29049,
+      "mAP50": 0.26426,
+      "mAP50-95": 0.14896,
+      "params_M": 2.769,
+      "GFLOPs": 7.014,
+      "lat_p50_ms": 8.98,
+      "lat_p95_ms": 9.517,
+      "fps_p50": 111.4,
+      "matched_pretrained_tensors": 448,
+      "batch": 16,
+      "train_min": 33.17,
+      "time_budget_stopped": "否",
+      "epochs_completed": 41,
+      "ms_branch_weight_abs_mean": 0.016286
+    }
+  ],
+  "per_class": {
+    "baseline": {
+      "pedestrian": {
+        "ap50": 0.2137,
+        "ap50_95": 0.0827
+      },
+      "people": {
+        "ap50": 0.1069,
+        "ap50_95": 0.0356
+      },
+      "bicycle": {
+        "ap50": 0.0523,
+        "ap50_95": 0.0202
+      },
+      "car": {
+        "ap50": 0.6551,
+        "ap50_95": 0.3995
+      },
+      "van": {
+        "ap50": 0.2921,
+        "ap50_95": 0.1845
+      },
+      "truck": {
+        "ap50": 0.3257,
+        "ap50_95": 0.1997
+      },
+      "tricycle": {
+        "ap50": 0.1164,
+        "ap50_95": 0.0592
+      },
+      "awning-tricycle": {
+        "ap50": 0.1353,
+        "ap50_95": 0.0715
+      },
+      "bus": {
+        "ap50": 0.5006,
+        "ap50_95": 0.3338
+      },
+      "motor": {
+        "ap50": 0.209,
+        "ap50_95": 0.0778
+      }
+    },
+    "scale_s": {
+      "pedestrian": {
+        "ap50": 0.2743,
+        "ap50_95": 0.1122
+      },
+      "people": {
+        "ap50": 0.1383,
+        "ap50_95": 0.0476
+      },
+      "bicycle": {
+        "ap50": 0.0982,
+        "ap50_95": 0.0397
+      },
+      "car": {
+        "ap50": 0.7222,
+        "ap50_95": 0.459
+      },
+      "van": {
+        "ap50": 0.3827,
+        "ap50_95": 0.2528
+      },
+      "truck": {
+        "ap50": 0.4125,
+        "ap50_95": 0.2679
+      },
+      "tricycle": {
+        "ap50": 0.1829,
+        "ap50_95": 0.1019
+      },
+      "awning-tricycle": {
+        "ap50": 0.1843,
+        "ap50_95": 0.103
+      },
+      "bus": {
+        "ap50": 0.583,
+        "ap50_95": 0.4107
+      },
+      "motor": {
+        "ap50": 0.2829,
+        "ap50_95": 0.1135
+      }
+    },
+    "hks_bb4": {
+      "pedestrian": {
+        "ap50": 0.218,
+        "ap50_95": 0.085
+      },
+      "people": {
+        "ap50": 0.1101,
+        "ap50_95": 0.0386
+      },
+      "bicycle": {
+        "ap50": 0.0572,
+        "ap50_95": 0.0211
+      },
+      "car": {
+        "ap50": 0.6615,
+        "ap50_95": 0.4038
+      },
+      "van": {
+        "ap50": 0.3048,
+        "ap50_95": 0.1938
+      },
+      "truck": {
+        "ap50": 0.3408,
+        "ap50_95": 0.2072
+      },
+      "tricycle": {
+        "ap50": 0.1331,
+        "ap50_95": 0.0655
+      },
+      "awning-tricycle": {
+        "ap50": 0.1587,
+        "ap50_95": 0.0843
+      },
+      "bus": {
+        "ap50": 0.5121,
+        "ap50_95": 0.3404
+      },
+      "motor": {
+        "ap50": 0.2148,
+        "ap50_95": 0.0812
+      }
+    },
+    "s_hks_bb4": {
+      "pedestrian": {
+        "ap50": 0.2779,
+        "ap50_95": 0.1133
+      },
+      "people": {
+        "ap50": 0.1439,
+        "ap50_95": 0.0494
+      },
+      "bicycle": {
+        "ap50": 0.1044,
+        "ap50_95": 0.042
+      },
+      "car": {
+        "ap50": 0.7262,
+        "ap50_95": 0.4599
+      },
+      "van": {
+        "ap50": 0.3788,
+        "ap50_95": 0.2504
+      },
+      "truck": {
+        "ap50": 0.4191,
+        "ap50_95": 0.2687
+      },
+      "tricycle": {
+        "ap50": 0.1924,
+        "ap50_95": 0.1003
+      },
+      "awning-tricycle": {
+        "ap50": 0.1958,
+        "ap50_95": 0.1104
+      },
+      "bus": {
+        "ap50": 0.5858,
+        "ap50_95": 0.4118
+      },
+      "motor": {
+        "ap50": 0.2932,
+        "ap50_95": 0.1168
+      }
+    },
+    "hks_bb3": {
+      "pedestrian": {
+        "ap50": 0.2142,
+        "ap50_95": 0.0836
+      },
+      "people": {
+        "ap50": 0.1047,
+        "ap50_95": 0.0357
+      },
+      "bicycle": {
+        "ap50": 0.0471,
+        "ap50_95": 0.0173
+      },
+      "car": {
+        "ap50": 0.6538,
+        "ap50_95": 0.4007
+      },
+      "van": {
+        "ap50": 0.2957,
+        "ap50_95": 0.1872
+      },
+      "truck": {
+        "ap50": 0.3263,
+        "ap50_95": 0.202
+      },
+      "tricycle": {
+        "ap50": 0.1225,
+        "ap50_95": 0.0631
+      },
+      "awning-tricycle": {
+        "ap50": 0.1539,
+        "ap50_95": 0.0799
+      },
+      "bus": {
+        "ap50": 0.5092,
+        "ap50_95": 0.3392
+      },
+      "motor": {
+        "ap50": 0.2153,
+        "ap50_95": 0.081
+      }
+    }
+  }
+}

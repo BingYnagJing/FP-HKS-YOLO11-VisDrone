@@ -1,0 +1,142 @@
+{
+  "baseline": {
+    "tiny_<16": {
+      "hit": 11972,
+      "total": 54518,
+      "recall_pct": 21.96
+    },
+    "small_16-32": {
+      "hit": 10421,
+      "total": 15470,
+      "recall_pct": 67.36
+    },
+    "medium_32-96": {
+      "hit": 3849,
+      "total": 4995,
+      "recall_pct": 77.06
+    },
+    "large_>=96": {
+      "hit": 93,
+      "total": 118,
+      "recall_pct": 78.81
+    },
+    "_summary": {
+      "images": 1610,
+      "pred_boxes_total": 42285,
+      "preds_per_img": 26.26,
+      "conf": 0.25
+    }
+  },
+  "scale_s": {
+    "tiny_<16": {
+      "hit": 15390,
+      "total": 54518,
+      "recall_pct": 28.23
+    },
+    "small_16-32": {
+      "hit": 11331,
+      "total": 15470,
+      "recall_pct": 73.24
+    },
+    "medium_32-96": {
+      "hit": 3999,
+      "total": 4995,
+      "recall_pct": 80.06
+    },
+    "large_>=96": {
+      "hit": 96,
+      "total": 118,
+      "recall_pct": 81.36
+    },
+    "_summary": {
+      "images": 1610,
+      "pred_boxes_total": 46328,
+      "preds_per_img": 28.78,
+      "conf": 0.25
+    }
+  },
+  "hks_bb4": {
+    "tiny_<16": {
+      "hit": 12170,
+      "total": 54518,
+      "recall_pct": 22.32
+    },
+    "small_16-32": {
+      "hit": 10522,
+      "total": 15470,
+      "recall_pct": 68.02
+    },
+    "medium_32-96": {
+      "hit": 3921,
+      "total": 4995,
+      "recall_pct": 78.5
+    },
+    "large_>=96": {
+      "hit": 88,
+      "total": 118,
+      "recall_pct": 74.58
+    },
+    "_summary": {
+      "images": 1610,
+      "pred_boxes_total": 42796,
+      "preds_per_img": 26.58,
+      "conf": 0.25
+    }
+  },
+  "s_hks_bb4": {
+    "tiny_<16": {
+      "hit": 15468,
+      "total": 54518,
+      "recall_pct": 28.37
+    },
+    "small_16-32": {
+      "hit": 11362,
+      "total": 15470,
+      "recall_pct": 73.45
+    },
+    "medium_32-96": {
+      "hit": 4024,
+      "total": 4995,
+      "recall_pct": 80.56
+    },
+    "large_>=96": {
+      "hit": 99,
+      "total": 118,
+      "recall_pct": 83.9
+    },
+    "_summary": {
+      "images": 1610,
+      "pred_boxes_total": 46359,
+      "preds_per_img": 28.79,
+      "conf": 0.25
+    }
+  },
+  "hks_bb3": {
+    "tiny_<16": {
+      "hit": 12024,
+      "total": 54518,
+      "recall_pct": 22.06
+    },
+    "small_16-32": {
+      "hit": 10491,
+      "total": 15470,
+      "recall_pct": 67.82
+    },
+    "medium_32-96": {
+      "hit": 3888,
+      "total": 4995,
+      "recall_pct": 77.84
+    },
+    "large_>=96": {
+      "hit": 91,
+      "total": 118,
+      "recall_pct": 77.12
+    },
+    "_summary": {
+      "images": 1610,
+      "pred_boxes_total": 42862,
+      "preds_per_img": 26.62,
+      "conf": 0.25
+    }
+  }
+}
